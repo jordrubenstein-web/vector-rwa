@@ -1,0 +1,10 @@
+node_modules/
+pitch-deck/.venv/
+target/
+.anchor/
+dist/
+.env
+.env.local
+.env*.local
+*.log
+.DS_Store
